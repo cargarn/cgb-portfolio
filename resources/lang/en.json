@@ -1,8 +1,7 @@
 {
   "meta": {
     "title": "Carlos GB - Software Engineer | Portfolio",
-    "description": "Carlos Garnacho, software engineer specialized in React, JavaScript and Node.js. Explore my projects and experience in modern web development.",
-    "keywords": "Carlos Garnacho, web developer, software engineer, React, JavaScript, Node.js, portfolio, programmer, web development"
+    "description": "Carlos Garnacho Benito is a software engineer specializing in React, JavaScript, TypeScript, and Node.js. Explore his professional experience and education."
   },
   "header": {
     "jobTitle": "Software Engineer",
@@ -28,6 +27,7 @@
   },
   "footer": {
     "copyright": "&copy; {year} Carlos Garnacho Benito",
+    "version": "Version {version}",
     "github": "Carlos Garnacho Benito's GitHub profile",
     "linkedin": "Carlos Garnacho Benito's LinkedIn profile"
   }

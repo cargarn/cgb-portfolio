@@ -4,10 +4,6 @@ Allow: /
 # Sitemap
 Sitemap: https://carlosgarnacho.dev/sitemap.xml
 
-# Crawl-delay (optional)
-Crawl-delay: 1
-
-# Disallow archivos no importantes
+# Private and log files are not public pages
 Disallow: /private/
-Disallow: /*.json$
 Disallow: /*.log$

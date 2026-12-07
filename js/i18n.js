@@ -63,6 +63,16 @@ class LanguageManager {
 
       element.innerHTML = text || "";
     });
+
+    const footerVersion = document.getElementById("site-version");
+    const version =
+      document.querySelector('meta[name="version"]')?.content || "development";
+    if (footerVersion) {
+      footerVersion.textContent = json.footer.version.replace(
+        "{version}",
+        version
+      );
+    }
   }
 
   updateMetaTags() {
@@ -76,12 +86,6 @@ class LanguageManager {
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
       metaDescription.setAttribute("content", t.meta.description);
-    }
-
-    // Update meta keywords
-    const metaKeywords = document.querySelector('meta[name="keywords"]');
-    if (metaKeywords) {
-      metaKeywords.setAttribute("content", t.meta.keywords);
     }
 
     // Update Open Graph tags
